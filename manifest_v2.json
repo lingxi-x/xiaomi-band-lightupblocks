@@ -1,0 +1,38 @@
+{
+  "item": {
+    "id": "com.lingxi.lightupblocks",
+    "restype": "quick_app",
+    "name": "点亮方块",
+    "description": "# 点亮方块\n\n按照REDMI Watch 6的官方应用商店的点亮方块复刻而来\n\n玩法是熟悉的「Lights Out」变体：棋盘上每个方块有亮 / 灭两种状态，点一下会翻转「自己 + 上下左右」，把所有方块点亮就通关。\n\n## 功能对照（已还原）\n\n| 功能 | 说明 |\n| --- | --- |\n| 三种棋盘 | `3×3` / `4×4` / `5×5`，顶部胶囊分段切换；停在某一档且还没落子时再点当前档会重开一局 |\n| 步数统计 | 左上标题右侧实时显示已走步数 |\n| 最少步数提示 | 每次开局计算出**理论最少步数**，显示在棋盘上方 |\n| 最佳纪录 | 按 `3 / 4 / 5` 分别记录历史最优步数，显示为「· 最佳 N 步」；破纪录时通关弹窗出现「新纪录」 |\n| 通关弹窗 | 半透明遮罩 + 卡片，展示「总步数 X · 最少 Y 步」，按钮「再来一局」 |\n| 重置 / 换一局 | 重置回到本局初始盘面（步数清零）；换一局重新生成题目 |",
+    "preview": [
+      "media/preview-01-gameplay.png",
+      "media/preview-02-sizes.png",
+      "media/preview-03-flip.png",
+      "media/preview-04-win.png",
+      "media/preview-05-hint-best.png",
+      "media/preview-06-casual.png"
+    ],
+    "icon": "media/icon-192x192.png",
+    "cover": "media/cover-1200x800.png",
+    "author": [
+      {
+        "name": "lingxi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.lingxi.lightupblocks.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.lingxi.lightupblocks.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
